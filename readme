@@ -1,0 +1,34 @@
+# 📂 Smart File Organizer
+
+> 🏆 **Project 2 of 45** | Python Practice Challenge
+
+A Python automation script that keeps your computer clean by automatically organizing files into specific subfolders based on their extensions.
+
+## 📋 About the Project
+
+This project is part of my personal challenge to create **45 small projects** to exercise and master my Python knowledge.
+
+This specific script solves the problem of digital clutter. It scans a specific directory, identifies file types, and moves them into categorized folders such as Images, Documents, Music, and Videos.
+
+## 🚀 Features
+
+- [x] **Automatic Detection:** Identifies file extensions (.jpg, .pdf, .mp3, etc.).
+- [x] **Smart Sorting:** Moves files into categorized subfolders.
+- [x] **Auto-Create Folders:** Generates the necessary folders if they don't exist.
+- [x] **Clean Code:** Optimized logic using Python best practices (DRY principle).
+
+## 🛠️ Technologies
+
+* **Python 3**
+* `os` Library (System navigation and path handling)
+* `shutil` Library (File operations)
+
+## 📦 How to Use
+
+1. Ensure you have Python installed on your machine.
+2. Download or clone this repository.
+3. Open `smart_file_organizer.py` and **set the `directory_path` variable** to the folder you want to organize.
+4. Run the script via terminal:
+
+```bash
+python smart_file_organizer.py
